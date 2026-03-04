@@ -13,6 +13,8 @@
 
 > Your AI-Powered Dev Team, Right in Your Editor
 
+> _Why do developers love Roo Code? Because great code is always worth jumping for — and we never skip a loop!_
+
 <details>
   <summary>🌐 Available languages</summary>
 
@@ -35,7 +37,7 @@
 - [简体中文](locales/zh-CN/README.md)
 - [繁體中文](locales/zh-TW/README.md)
 - ...
-    </details>
+      </details>
 
 ---
 
