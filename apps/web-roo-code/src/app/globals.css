@@ -38,6 +38,10 @@
 	--chart-12: 298 100% 50%;
 	--chart-13: 324 100% 50%;
 	--chart-14: 358 100% 50%;
+
+	--roo-home-bg: 38 70% 96%;
+	--roo-home-panel: 40 57% 99%;
+	--roo-home-ink: 20 22% 12%;
 }
 
 .dark {
@@ -60,6 +64,10 @@
 	--border: 0 0% 14.9%;
 	--input: 0 0% 14.9%;
 	--ring: 0 0% 83.1%;
+
+	--roo-home-bg: 220 22% 8%;
+	--roo-home-panel: 216 18% 12%;
+	--roo-home-ink: 36 35% 96%;
 }
 
 @layer base {
@@ -68,5 +76,35 @@
 	}
 	body {
 		@apply bg-background text-foreground;
+	}
+}
+
+.roo-grid {
+	background-image:
+		linear-gradient(to right, rgb(29 20 15 / 0.06) 1px, transparent 1px),
+		linear-gradient(to bottom, rgb(29 20 15 / 0.06) 1px, transparent 1px);
+	background-size: 72px 72px;
+	mask-image: radial-gradient(circle at center, black 52%, transparent 86%);
+}
+
+.dark .roo-grid {
+	background-image:
+		linear-gradient(to right, rgb(255 255 255 / 0.05) 1px, transparent 1px),
+		linear-gradient(to bottom, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+}
+
+.roo-orb {
+	border-radius: 9999px;
+	filter: blur(10px);
+	animation: roo-float 14s ease-in-out infinite;
+}
+
+@keyframes roo-float {
+	0%,
+	100% {
+		transform: translate3d(0, 0, 0) scale(1);
+	}
+	50% {
+		transform: translate3d(0, -18px, 0) scale(1.04);
 	}
 }
