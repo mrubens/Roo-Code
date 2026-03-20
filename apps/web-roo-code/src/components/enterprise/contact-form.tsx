@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useRef } from "react"
+import { useRef, useState } from "react"
 import { z } from "zod"
 
 import {
@@ -14,6 +14,8 @@ import {
 	DialogTrigger,
 } from "@/components/ui"
 
+import { createHumanCheckChallenge, isHumanCheckAnswerCorrect } from "./contact-form-human-check"
+
 // Define the form schema using Zod
 const contactFormSchema = z.object({
 	name: z.string().min(1, "Name is required"),
@@ -22,6 +24,7 @@ const contactFormSchema = z.object({
 	website: z.string().url("Invalid website URL").or(z.string().length(0)),
 	engineerCount: z.enum(["1-10", "11-50", "51-200", "201-500", "501-1000", "1000+"]),
 	formType: z.enum(["early-access", "demo"]),
+	humanCheck: z.string().min(1, "Please complete the human check"),
 	_honeypot: z.string().optional(),
 })
 
@@ -36,6 +39,7 @@ export function ContactForm({ formType, buttonText, buttonClassName }: ContactFo
 	const [isSubmitting, setIsSubmitting] = useState(false)
 	const [formErrors, setFormErrors] = useState<Record<string, string>>({})
 	const [submitStatus, setSubmitStatus] = useState<"idle" | "success" | "error">("idle")
+	const [humanCheck, setHumanCheck] = useState(() => createHumanCheckChallenge())
 	const formRef = useRef<HTMLFormElement>(null)
 
 	const formTitle = formType === "early-access" ? "Become an Early Access Partner" : "Request a Demo"
@@ -52,6 +56,16 @@ export function ContactForm({ formType, buttonText, buttonClassName }: ContactFo
 	// Check if Basin endpoint is configured
 	if (!BASIN_ENDPOINT) {
 		console.warn("NEXT_PUBLIC_BASIN_ENDPOINT is not configured. Form submissions will not work.")
+	}
+
+	const handleDialogOpenChange = (open: boolean) => {
+		setIsOpen(open)
+
+		if (open) {
+			setSubmitStatus("idle")
+			setFormErrors({})
+			setHumanCheck(createHumanCheckChallenge())
+		}
 	}
 
 	const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -71,6 +85,7 @@ export function ContactForm({ formType, buttonText, buttonClassName }: ContactFo
 			website: formData.get("website") as string,
 			engineerCount: formData.get("engineerCount") as string,
 			formType,
+			humanCheck: formData.get("humanCheck") as string,
 			// Include honeypot field for spam protection
 			_honeypot: formData.get("_honeypot") as string,
 		}
@@ -78,9 +93,25 @@ export function ContactForm({ formType, buttonText, buttonClassName }: ContactFo
 		// Validate form data on client side
 		try {
 			contactFormSchema.parse(data)
+			if (!isHumanCheckAnswerCorrect(data.humanCheck, humanCheck)) {
+				setFormErrors({
+					humanCheck: "Please answer the human check correctly before submitting.",
+				})
+				return
+			}
 
 			// Submit data to Basin
 			try {
+				const payload = {
+					name: data.name,
+					company: data.company,
+					email: data.email,
+					website: data.website,
+					engineerCount: data.engineerCount,
+					formType: data.formType,
+					_honeypot: data._honeypot,
+				}
+
 				const response = await fetch(BASIN_ENDPOINT, {
 					method: "POST",
 					headers: {
@@ -88,7 +119,7 @@ export function ContactForm({ formType, buttonText, buttonClassName }: ContactFo
 						Accept: "application/json",
 					},
 					mode: "cors", // Ensure proper CORS handling
-					body: JSON.stringify(data),
+					body: JSON.stringify(payload),
 				})
 
 				// Basin returns a 200 status code on success
@@ -103,6 +134,7 @@ export function ContactForm({ formType, buttonText, buttonClassName }: ContactFo
 							if (form) {
 								form.reset()
 							}
+							setHumanCheck(createHumanCheckChallenge())
 						} else {
 							console.error("Basin error:", responseData)
 							setSubmitStatus("error")
@@ -114,6 +146,7 @@ export function ContactForm({ formType, buttonText, buttonClassName }: ContactFo
 						if (form) {
 							form.reset()
 						}
+						setHumanCheck(createHumanCheckChallenge())
 					}
 				} else {
 					// Handle error response from Basin (4xx or 5xx)
@@ -147,7 +180,7 @@ export function ContactForm({ formType, buttonText, buttonClassName }: ContactFo
 	}
 
 	return (
-		<Dialog open={isOpen} onOpenChange={setIsOpen}>
+		<Dialog open={isOpen} onOpenChange={handleDialogOpenChange}>
 			<DialogTrigger asChild>
 				<Button className={buttonClassName || ""}>{buttonText}</Button>
 			</DialogTrigger>
@@ -267,6 +300,27 @@ export function ContactForm({ formType, buttonText, buttonClassName }: ContactFo
 							{formErrors.engineerCount && (
 								<p className="text-xs text-red-500">{formErrors.engineerCount}</p>
 							)}
+						</div>
+
+						<div className="space-y-2">
+							<label htmlFor="humanCheck" className="text-sm font-medium">
+								Human check <span className="text-red-500">*</span>
+							</label>
+							<input
+								id="humanCheck"
+								name="humanCheck"
+								type="text"
+								inputMode="numeric"
+								className={`w-full rounded-md border ${
+									formErrors.humanCheck ? "border-red-500" : "border-input"
+								} bg-background px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-ring`}
+								placeholder={humanCheck.prompt}
+								aria-describedby="humanCheckHelp"
+							/>
+							<p id="humanCheckHelp" className="text-xs text-muted-foreground">
+								{humanCheck.prompt}
+							</p>
+							{formErrors.humanCheck && <p className="text-xs text-red-500">{formErrors.humanCheck}</p>}
 						</div>
 
 						{submitStatus === "error" && (
