@@ -70,3 +70,31 @@
 		@apply bg-background text-foreground;
 	}
 }
+
+.homepage-orange {
+	--primary: 24 96% 53%;
+	--primary-foreground: 0 0% 100%;
+	--secondary: 32 100% 96%;
+	--secondary-foreground: 24 80% 22%;
+	--muted: 34 100% 97%;
+	--muted-foreground: 24 16% 38%;
+	--accent: 32 100% 95%;
+	--accent-foreground: 24 80% 22%;
+	--border: 28 44% 86%;
+	--input: 28 44% 86%;
+	--ring: 24 96% 53%;
+}
+
+.dark .homepage-orange {
+	--primary: 24 100% 62%;
+	--primary-foreground: 24 20% 10%;
+	--secondary: 24 20% 14%;
+	--secondary-foreground: 34 100% 94%;
+	--muted: 24 18% 12%;
+	--muted-foreground: 30 28% 72%;
+	--accent: 24 18% 16%;
+	--accent-foreground: 34 100% 94%;
+	--border: 24 14% 22%;
+	--input: 24 14% 22%;
+	--ring: 24 100% 62%;
+}
