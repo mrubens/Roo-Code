@@ -17,17 +17,17 @@ export const revalidate = 3600
 
 export default async function Home() {
 	return (
-		<>
+		<div className="homepage-orange">
 			<StructuredData />
-			<section className="relative flex flex-col items-center overflow-hidden pt-20 pb-12 md:pt-32 md:pb-16">
+			<section className="relative flex flex-col items-center overflow-hidden bg-gradient-to-b from-orange-50/80 via-background to-background pt-20 pb-12 dark:from-orange-950/20 md:pt-32 md:pb-16">
 				<div className="absolute inset-y-0 left-1/2 h-full w-full max-w-[1200px] -translate-x-1/2 z-1">
-					<div className="absolute left-1/2 top-1/2 h-[400px] w-full -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet-500/10 dark:bg-violet-700/20 blur-[140px]" />
+					<div className="absolute left-1/2 top-1/2 h-[400px] w-full -translate-x-1/2 -translate-y-1/2 rounded-full bg-orange-500/15 dark:bg-orange-500/20 blur-[140px]" />
 				</div>
 				<div className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center">
 					<h1 className="text-3xl md:text-4xl font-bold tracking-tight text-foreground max-w-4xl mb-6">
 						Your AI Software Engineering Team is here.
 						<br />
-						<span className="text-muted-foreground">Interactive in the IDE, autonomous in the cloud.</span>
+						<span className="text-primary/80">Interactive in the IDE, autonomous in the cloud.</span>
 					</h1>
 					<div className="mt-2 max-w-3xl text-lg text-muted-foreground mb-10 space-y-3">
 						<p>
@@ -77,6 +77,6 @@ export default async function Home() {
 			<Testimonials />
 			<FAQSection />
 			<CTASection />
-		</>
+		</div>
 	)
 }

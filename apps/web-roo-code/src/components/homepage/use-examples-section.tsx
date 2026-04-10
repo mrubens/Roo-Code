@@ -303,9 +303,7 @@ function UseCaseCardContent({
 	return (
 		<div
 			className={`rounded-xl outline outline-border/50 bg-card/80 backdrop-blur-sm p-3 md:p-4 shadow-xl transition-all hover:shadow-xl hover:outline-8 ${className}`}>
-			<div
-				className="text-sm flex items-center gap-2 font-medium text-violet-600 mb-1"
-				style={{ opacity: opacity }}>
+			<div className="text-sm flex items-center gap-2 font-medium text-primary mb-1" style={{ opacity: opacity }}>
 				<Image
 					src={item.avatar}
 					className="size-6 rounded-full outline-1 outline-border"
