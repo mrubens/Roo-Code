@@ -9,7 +9,7 @@ export function CTASection() {
 				<h2 className="text-3xl font-bold tracking-tight sm:text-5xl mb-8">Build faster. Solo or Together.</h2>
 
 				<div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-					<Button size="lg" className="w-full sm:w-auto h-12 px-8 text-base">
+					<Button size="lg" className="bronze-primary-button w-full sm:w-auto h-12 px-8 text-base">
 						<a
 							href={EXTERNAL_LINKS.MARKETPLACE}
 							target="_blank"
@@ -20,7 +20,10 @@ export function CTASection() {
 						</a>
 					</Button>
 
-					<Button variant="outline" size="lg" className="w-full sm:w-auto h-12 px-8 text-base">
+					<Button
+						variant="outline"
+						size="lg"
+						className="bronze-outline-button w-full sm:w-auto h-12 px-8 text-base">
 						<a
 							href={EXTERNAL_LINKS.CLOUD_APP_SIGNUP}
 							target="_blank"

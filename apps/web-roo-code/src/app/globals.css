@@ -70,3 +70,91 @@
 		@apply bg-background text-foreground;
 	}
 }
+
+@layer components {
+	[data-home-theme="bronze"] {
+		--background: 34 56% 97%;
+		--foreground: 24 34% 18%;
+		--card: 34 58% 98%;
+		--card-foreground: 24 34% 18%;
+		--popover: 34 58% 98%;
+		--popover-foreground: 24 34% 18%;
+		--primary: 27 47% 37%;
+		--primary-foreground: 37 100% 98%;
+		--secondary: 34 37% 91%;
+		--secondary-foreground: 24 30% 22%;
+		--muted: 33 34% 92%;
+		--muted-foreground: 25 16% 40%;
+		--accent: 35 41% 88%;
+		--accent-foreground: 24 34% 18%;
+		--border: 29 26% 78%;
+		--input: 29 26% 78%;
+		--ring: 27 47% 37%;
+	}
+
+	.bronze-home {
+		background:
+			radial-gradient(circle at top center, rgba(191, 125, 63, 0.22), transparent 34%),
+			linear-gradient(
+				180deg,
+				rgba(255, 251, 245, 0.98) 0%,
+				rgba(247, 236, 222, 0.72) 45%,
+				rgba(255, 250, 244, 0.98) 100%
+			);
+	}
+
+	.bronze-orb {
+		background: radial-gradient(circle, rgba(191, 125, 63, 0.26) 0%, rgba(191, 125, 63, 0.08) 42%, transparent 72%);
+	}
+
+	.bronze-panel {
+		@apply border border-border/70 bg-card/85 backdrop-blur-sm;
+		background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.58), rgba(255, 244, 231, 0.92));
+		box-shadow: 0 20px 60px rgba(107, 68, 36, 0.12);
+	}
+
+	.bronze-panel:hover {
+		box-shadow: 0 28px 72px rgba(107, 68, 36, 0.18);
+	}
+
+	.bronze-icon-shell {
+		@apply border border-border/80 bg-card/95;
+		box-shadow: 0 12px 32px rgba(107, 68, 36, 0.14);
+	}
+
+	.bronze-accent {
+		color: hsl(28 48% 39%);
+	}
+
+	.bronze-accent-soft {
+		color: hsl(27 30% 44%);
+	}
+
+	.bronze-primary-button {
+		border: 1px solid rgba(126, 78, 39, 0.18);
+		background: linear-gradient(135deg, rgb(126, 78, 39), rgb(176, 118, 64));
+		box-shadow: 0 18px 40px rgba(126, 78, 39, 0.24);
+		color: rgb(255, 249, 241);
+	}
+
+	.bronze-primary-button:hover {
+		background: linear-gradient(135deg, rgb(110, 67, 32), rgb(158, 105, 56));
+		box-shadow: 0 22px 48px rgba(126, 78, 39, 0.28);
+	}
+
+	.bronze-outline-button {
+		border-color: rgba(126, 78, 39, 0.22);
+		background: rgba(255, 249, 241, 0.8);
+		color: rgb(108, 65, 32);
+		box-shadow: 0 14px 30px rgba(126, 78, 39, 0.1);
+	}
+
+	.bronze-outline-button:hover {
+		background: rgba(249, 238, 223, 0.94);
+		color: rgb(92, 55, 27);
+	}
+
+	.bronze-highlight {
+		background: linear-gradient(180deg, rgba(197, 143, 70, 0.2), rgba(197, 143, 70, 0));
+	}
+}

@@ -187,7 +187,7 @@ export function Testimonials() {
 	return (
 		<section ref={containerRef} className="relative overflow-hidden border-t border-border py-32">
 			<div className="absolute inset-y-0 left-1/2 h-full w-full max-w-[1200px] -translate-x-1/2">
-				<div className="absolute left-1/2 top-1/2 h-[400px] w-full -translate-x-1/2 -translate-y-1/2 rounded-[100%] bg-violet-500/10 dark:bg-violet-700/30 blur-[120px]" />
+				<div className="bronze-orb absolute left-1/2 top-1/2 h-[400px] w-full -translate-x-1/2 -translate-y-1/2 rounded-[100%] blur-[120px]" />
 			</div>
 
 			<div className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8">
@@ -207,7 +207,7 @@ export function Testimonials() {
 					{/* Previous Button */}
 					<button
 						onClick={scrollPrev}
-						className="absolute left-1 top-1/2 z-20 -translate-y-1/2 rounded-full border border-border/50 bg-background/80 p-2 backdrop-blur-xl transition-all duration-300 hover:scale-110 hover:shadow-lg md:left-4 md:p-3 lg:left-8"
+						className="bronze-icon-shell absolute left-1 top-1/2 z-20 -translate-y-1/2 rounded-full p-2 backdrop-blur-xl transition-all duration-300 hover:scale-110 hover:shadow-lg md:left-4 md:p-3 lg:left-8"
 						aria-label="Previous testimonial">
 						<ChevronLeft className="h-5 w-5 text-muted-foreground transition-colors hover:text-foreground md:h-6 md:w-6" />
 					</button>
@@ -215,7 +215,7 @@ export function Testimonials() {
 					{/* Next Button */}
 					<button
 						onClick={scrollNext}
-						className="absolute right-1 top-1/2 z-20 -translate-y-1/2 rounded-full border border-border/50 bg-background/80 p-2 backdrop-blur-xl transition-all duration-300 hover:scale-110 hover:shadow-lg md:right-4 md:p-3 lg:right-8"
+						className="bronze-icon-shell absolute right-1 top-1/2 z-20 -translate-y-1/2 rounded-full p-2 backdrop-blur-xl transition-all duration-300 hover:scale-110 hover:shadow-lg md:right-4 md:p-3 lg:right-8"
 						aria-label="Next testimonial">
 						<ChevronRight className="h-5 w-5 text-muted-foreground transition-colors hover:text-foreground md:h-6 md:w-6" />
 					</button>
@@ -232,7 +232,7 @@ export function Testimonials() {
 									key={testimonial.name}
 									className="relative min-w-0 flex-[0_0_85%] px-2 md:flex-[0_0_70%] md:px-4 lg:flex-[0_0_30%]">
 									<div className="group relative py-10 h-full">
-										<div className="relative flex h-full flex-col rounded-2xl border border-border bg-background transition-all duration-500 ease-out group-hover:scale-[1.02] group-hover:border-border group-hover:bg-background/40 group-hover:shadow-xl dark:border-border/70 dark:bg-background/40 dark:group-hover:border-border dark:group-hover:bg-background/60 dark:group-hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)]">
+										<div className="bronze-panel relative flex h-full flex-col rounded-2xl transition-all duration-500 ease-out group-hover:scale-[1.02] group-hover:border-border group-hover:bg-background/40 group-hover:shadow-xl">
 											<div className="flex flex-1 flex-col p-4 md:p-6">
 												<div className="flex-1">
 													<p className="relative text-sm leading-relaxed text-muted-foreground transition-colors duration-300 group-hover:text-foreground/80 dark:text-foreground/70 dark:group-hover:text-foreground/90">
@@ -254,7 +254,10 @@ export function Testimonials() {
 															<span className="flex items-center mt-1">
 																{" "}
 																{Array.from({ length: testimonial.stars }, (_, i) => (
-																	<Star key={i} className="size-4 fill-violet-500" />
+																	<Star
+																		key={i}
+																		className="bronze-accent size-4 fill-current"
+																	/>
 																))}
 															</span>
 														)}
