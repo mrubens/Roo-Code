@@ -17,11 +17,11 @@ export const revalidate = 3600
 
 export default async function Home() {
 	return (
-		<>
+		<div className="homepage-theme">
 			<StructuredData />
 			<section className="relative flex flex-col items-center overflow-hidden pt-20 pb-12 md:pt-32 md:pb-16">
 				<div className="absolute inset-y-0 left-1/2 h-full w-full max-w-[1200px] -translate-x-1/2 z-1">
-					<div className="absolute left-1/2 top-1/2 h-[400px] w-full -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet-500/10 dark:bg-violet-700/20 blur-[140px]" />
+					<div className="absolute left-1/2 top-1/2 h-[420px] w-full -translate-x-1/2 -translate-y-1/2 rounded-full bg-pink-400/20 dark:bg-pink-500/25 blur-[140px]" />
 				</div>
 				<div className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center">
 					<h1 className="text-3xl md:text-4xl font-bold tracking-tight text-foreground max-w-4xl mb-6">
@@ -77,6 +77,6 @@ export default async function Home() {
 			<Testimonials />
 			<FAQSection />
 			<CTASection />
-		</>
+		</div>
 	)
 }
