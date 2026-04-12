@@ -304,7 +304,7 @@ function UseCaseCardContent({
 		<div
 			className={`rounded-xl outline outline-border/50 bg-card/80 backdrop-blur-sm p-3 md:p-4 shadow-xl transition-all hover:shadow-xl hover:outline-8 ${className}`}>
 			<div
-				className="text-sm flex items-center gap-2 font-medium text-violet-600 mb-1"
+				className="text-sm flex items-center gap-2 font-medium text-amber-700 dark:text-amber-300 mb-1"
 				style={{ opacity: opacity }}>
 				<Image
 					src={item.avatar}
@@ -381,7 +381,7 @@ export function UseExamplesSection({ agentTitle = false }: { agentTitle?: boolea
 	return (
 		<section className="pt-24 bg-background overflow-hidden relative">
 			<div className="absolute inset-y-0 left-1/2 h-full w-full max-w-[1200px] -translate-x-1/2">
-				<div className="absolute left-1/2 top-1/2 h-[700px] w-full -translate-x-1/2 -translate-y-1/2 rounded-full bg-foreground/10 blur-[140px]" />
+				<div className="absolute left-1/2 top-1/2 h-[700px] w-full -translate-x-1/2 -translate-y-1/2 rounded-full bg-amber-300/20 dark:bg-amber-500/10 blur-[140px]" />
 			</div>
 			<div className="container px-4 mx-auto sm:px-6 lg:px-8">
 				<div className="text-center mb-16">

@@ -16,15 +16,15 @@ export function OptionOverviewSection() {
 				</div>
 				<div className="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-5xl mx-auto relative z-1">
 					<div className="absolute left-1/2 top-[140px] -translate-x-1/2 z-1">
-						<div className="rounded-full size-[300px] border-[10px] border-dashed animate-[spin_10s_linear_infinite] blur-[5px]" />
+						<div className="rounded-full size-[300px] border-[10px] border-dashed border-amber-500/35 animate-[spin_10s_linear_infinite] blur-[5px]" />
 					</div>
 
-					<div className="rounded-3xl bg-card outline outline-border/50 hover:outline-8 shadow-xl p-8 h-full group transition-all hover:shadow-2xl hover:shadow-blue-800/30 relative">
+					<div className="rounded-3xl bg-card outline outline-border/50 hover:outline-8 shadow-xl p-8 h-full group transition-all hover:shadow-2xl hover:shadow-amber-900/20 relative">
 						<div className="size-15 p-3 rounded-full flex items-center justify-center shadow-lg absolute -top-4 -right-2 transition-all outline outline-foreground/5 bg-card group group-hover:outline-3 group-hover:scale-105">
-							<Laptop className="size-8 text-blue-500" strokeWidth={1.5} />
+							<Laptop className="size-8 text-amber-600 dark:text-amber-400" strokeWidth={1.5} />
 						</div>
 						<h3 className="text-2xl font-bold tracking-tight mb-2">Roo Code VS Code Extension</h3>
-						<p className="font-semibold text-blue-500 mb-4">For Individual Work</p>
+						<p className="font-semibold text-amber-700 dark:text-amber-300 mb-4">For Individual Work</p>
 
 						<div className="text-muted-foreground mb-4">
 							<p>
@@ -44,7 +44,10 @@ export function OptionOverviewSection() {
 							</p>
 						</div>
 
-						<Button size="lg" variant="default" className="bg-blue-600 hover:bg-blue-600/80">
+						<Button
+							size="lg"
+							variant="default"
+							className="bg-amber-600 text-amber-50 hover:bg-amber-600/85">
 							<a
 								href={EXTERNAL_LINKS.MARKETPLACE}
 								target="_blank"
@@ -56,12 +59,14 @@ export function OptionOverviewSection() {
 						</Button>
 					</div>
 
-					<div className="rounded-3xl bg-card outline outline-border/50 hover:outline-8 shadow-xl p-8 h-full group transition-all hover:shadow-2xl hover:shadow-blue-800/30 relative">
+					<div className="rounded-3xl bg-card outline outline-border/50 hover:outline-8 shadow-xl p-8 h-full group transition-all hover:shadow-2xl hover:shadow-yellow-900/20 relative">
 						<div className="size-15 p-3 rounded-full flex items-center justify-center shadow-lg absolute -top-4 -right-2 transition-all outline outline-foreground/5 bg-card group group-hover:outline-3 group-hover:scale-105">
-							<Cloud className="size-8 text-violet-500" strokeWidth={1.5} />
+							<Cloud className="size-8 text-yellow-600 dark:text-yellow-400" strokeWidth={1.5} />
 						</div>
 						<h3 className="text-2xl font-bold tracking-tight mb-2">Roo Code Cloud</h3>
-						<div className="font-semibold text-violet-500 mb-4">For Team Work with Agents</div>
+						<div className="font-semibold text-yellow-700 dark:text-yellow-300 mb-4">
+							For Team Work with Agents
+						</div>
 
 						<div className="text-muted-foreground mb-4">
 							<p>
@@ -85,7 +90,10 @@ export function OptionOverviewSection() {
 							</p>
 						</div>
 
-						<Button size="lg" variant="default" className="bg-violet-600 hover:bg-violet-600/80">
+						<Button
+							size="lg"
+							variant="default"
+							className="bg-yellow-600 text-stone-950 hover:bg-yellow-600/85">
 							<a href={EXTERNAL_LINKS.CLOUD_APP_SIGNUP_HOME} className="flex items-center justify-center">
 								Try now for free
 								<ArrowRight className="ml-2" />
