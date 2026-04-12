@@ -69,4 +69,51 @@
 	body {
 		@apply bg-background text-foreground;
 	}
+
+	.homepage-purple {
+		--background: 272 100% 98%;
+		--foreground: 276 28% 16%;
+		--card: 270 100% 99%;
+		--card-foreground: 276 28% 16%;
+		--popover: 270 100% 99%;
+		--popover-foreground: 276 28% 16%;
+		--primary: 270 56% 46%;
+		--primary-foreground: 0 0% 100%;
+		--secondary: 274 49% 93%;
+		--secondary-foreground: 276 28% 16%;
+		--muted: 272 41% 93%;
+		--muted-foreground: 275 18% 38%;
+		--accent: 277 73% 90%;
+		--accent-foreground: 276 28% 16%;
+		--border: 274 29% 84%;
+		--input: 274 29% 84%;
+		--ring: 272 72% 55%;
+		isolation: isolate;
+		background:
+			radial-gradient(circle at top, hsl(278 100% 83% / 0.55), transparent 34%),
+			linear-gradient(180deg, hsl(270 100% 99%), hsl(272 56% 95%) 40%, hsl(279 32% 92%) 100%);
+	}
+
+	.dark .homepage-purple {
+		--background: 274 29% 9%;
+		--foreground: 274 100% 96%;
+		--card: 274 29% 12%;
+		--card-foreground: 274 100% 96%;
+		--popover: 274 29% 12%;
+		--popover-foreground: 274 100% 96%;
+		--primary: 273 95% 79%;
+		--primary-foreground: 276 36% 12%;
+		--secondary: 274 21% 18%;
+		--secondary-foreground: 274 100% 96%;
+		--muted: 274 21% 16%;
+		--muted-foreground: 272 30% 74%;
+		--accent: 276 20% 23%;
+		--accent-foreground: 274 100% 96%;
+		--border: 274 16% 25%;
+		--input: 274 16% 25%;
+		--ring: 273 95% 79%;
+		background:
+			radial-gradient(circle at top, hsl(276 93% 66% / 0.28), transparent 30%),
+			linear-gradient(180deg, hsl(274 32% 8%), hsl(272 25% 10%) 45%, hsl(278 22% 11%) 100%);
+	}
 }
