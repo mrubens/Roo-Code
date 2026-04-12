@@ -187,7 +187,7 @@ export function Testimonials() {
 	return (
 		<section ref={containerRef} className="relative overflow-hidden border-t border-border py-32">
 			<div className="absolute inset-y-0 left-1/2 h-full w-full max-w-[1200px] -translate-x-1/2">
-				<div className="absolute left-1/2 top-1/2 h-[400px] w-full -translate-x-1/2 -translate-y-1/2 rounded-[100%] bg-amber-300/25 dark:bg-amber-500/14 blur-[120px]" />
+				<div className="absolute left-1/2 top-1/2 h-[400px] w-full -translate-x-1/2 -translate-y-1/2 rounded-[100%] bg-violet-300/25 dark:bg-violet-500/14 blur-[120px]" />
 			</div>
 
 			<div className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8">
@@ -256,7 +256,7 @@ export function Testimonials() {
 																{Array.from({ length: testimonial.stars }, (_, i) => (
 																	<Star
 																		key={i}
-																		className="size-4 fill-amber-500 text-amber-500"
+																		className="size-4 fill-violet-500 text-violet-500"
 																	/>
 																))}
 															</span>
