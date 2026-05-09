@@ -70,3 +70,12 @@
 		@apply bg-background text-foreground;
 	}
 }
+
+@keyframes flappy-cloud-drift {
+	0% {
+		transform: translateX(100vw);
+	}
+	100% {
+		transform: translateX(-16rem);
+	}
+}
