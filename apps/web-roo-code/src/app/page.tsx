@@ -25,16 +25,16 @@ export default async function Home() {
 				</div>
 				<div className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center">
 					<h1 className="text-3xl md:text-4xl font-bold tracking-tight text-foreground max-w-4xl mb-6">
-						Your AI Software Engineering Team is here.
+						Your AI dev team is here. It has opinions about your code.
 						<br />
-						<span className="text-muted-foreground">Interactive in the IDE, autonomous in the cloud.</span>
+						<span className="text-muted-foreground">Hands-on in the IDE, hands-off in the cloud.</span>
 					</h1>
 					<div className="mt-2 max-w-3xl text-lg text-muted-foreground mb-10 space-y-3">
 						<p>
-							Use the <strong className="text-nowrap">Roo Code Extension</strong> on your computer for
-							full control, or delegate work to your{" "}
-							<strong className="text-nowrap">Roo Code Cloud Agents</strong> from the web, Slack, Github
-							or wherever your team is.
+							Pair with the <strong className="text-nowrap">Roo Code Extension</strong> on your machine
+							when you want the AI on a leash, or set the{" "}
+							<strong className="text-nowrap">Roo Code Cloud Agents</strong> loose from the web, Slack, or
+							GitHub when you really, really don&apos;t.
 						</p>
 					</div>
 					<div className="flex flex-col sm:flex-row gap-4 mb-16">
