@@ -198,7 +198,8 @@ export default function SlackPage(): JSX.Element {
 							</h1>
 							<p className="text-xl text-muted-foreground mb-8 max-w-2xl mx-auto lg:mx-0">
 								Mention @Roomote in any channel to explain code, plan features, or ship a PR, all
-								without leaving the conversation.
+								without leaving the conversation or turning the thread into a graveyard of &quot;any
+								updates?&quot;
 							</p>
 							<div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
 								<Button

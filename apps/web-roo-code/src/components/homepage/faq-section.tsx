@@ -18,7 +18,7 @@ const faqs: FAQItem[] = [
 			<>
 				Roo Code is an open-source, AI-powered coding assistant that runs in VS Code. It goes beyond simple
 				autocompletion by reading and writing across multiple files, executing commands, and adapting to your
-				workflow—like having a whole dev team right inside your editor.
+				workflow, like having a whole dev team right inside your editor, minus the calendar invites.
 			</>
 		),
 	},
@@ -40,8 +40,9 @@ const faqs: FAQItem[] = [
 		question: "Is Roo Code really free?",
 		answer: (
 			<>
-				Yes! Roo Code is completely free and open-source. You&apos;ll only pay for the AI model usage if you use
-				a paid API (like OpenAI). If you choose free or self-hosted models, there&apos;s no cost at all.
+				Yes. The extension itself costs exactly zero dollars and zero cents. You&apos;ll only pay for AI model
+				usage if you use a paid API (like OpenAI). If you choose free or self-hosted models, there&apos;s no
+				cost at all.
 			</>
 		),
 	},
@@ -148,7 +149,8 @@ const faqs: FAQItem[] = [
 			<>
 				Roo Code shines for both serious enterprise development and casual &quot;vibe coding.&quot; You can ask
 				it to quickly prototype ideas, refactor on the fly, or provide design suggestions—without a rigid,
-				step-by-step process.
+				step-by-step process. It can be buttoned-up when you need discipline and delightfully chaotic-neutral
+				when you just want to ship the weird idea.
 			</>
 		),
 	},
@@ -255,8 +257,8 @@ export function FAQSection() {
 						}}>
 						<h2 className="text-4xl font-bold tracking-tight sm:text-5xl">Frequently Asked Questions</h2>
 						<p className="mt-6 text-lg text-muted-foreground max-w-2xl mx-auto">
-							Everything you need to know about Roo Code and how it can transform your development
-							workflow.
+							Everything you need to know about Roo Code, including the questions your most skeptical
+							coworker is definitely going to ask.
 						</p>
 					</motion.div>
 				</div>

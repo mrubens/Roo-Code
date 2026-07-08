@@ -144,8 +144,9 @@ export default function PricingPage() {
 					<div className="text-center">
 						<h1 className="text-5xl font-bold tracking-tight">Roo Code Pricing</h1>
 						<p className="mt-4 text-lg text-muted-foreground">
-							For all of our products: the Roo Code VS Code Extension, Roo Code Cloud and the Roo Code
-							Router.
+							Straightforward pricing for the Roo Code VS Code Extension, Roo Code Cloud, and the Roo Code
+							Router. No mysterious seat math. No &quot;talk to sales to learn what numbers are&quot;
+							energy.
 						</p>
 					</div>
 				</div>
@@ -291,11 +292,7 @@ export default function PricingPage() {
 								<li>To pay for Cloud Agents running time (${PRICE_CREDITS}/hour)</li>
 								<li>
 									To pay for AI model inference costs (
-									<a
-										href="/provider"
-										target="_blank"
-										rel="noopener noreferrer"
-										className="underline">
+									<a href="/provider" target="_blank" rel="noopener noreferrer" className="underline">
 										varies by model
 									</a>
 									)

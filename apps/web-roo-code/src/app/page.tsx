@@ -24,18 +24,25 @@ export default async function Home() {
 					<div className="absolute left-1/2 top-1/2 h-[400px] w-full -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet-500/10 dark:bg-violet-700/20 blur-[140px]" />
 				</div>
 				<div className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center">
+					<p className="mb-4 rounded-full border border-border/60 bg-background/70 px-4 py-1.5 text-sm text-muted-foreground backdrop-blur-sm">
+						Serious software output. Slightly less serious personality.
+					</p>
 					<h1 className="text-3xl md:text-4xl font-bold tracking-tight text-foreground max-w-4xl mb-6">
 						Your AI Software Engineering Team is here.
 						<br />
-						<span className="text-muted-foreground">Interactive in the IDE, autonomous in the cloud.</span>
+						<span className="text-muted-foreground">
+							Interactive in the IDE, autonomous in the cloud, and far less opinionated about tabs vs.
+							spaces.
+						</span>
 					</h1>
 					<div className="mt-2 max-w-3xl text-lg text-muted-foreground mb-10 space-y-3">
 						<p>
 							Use the <strong className="text-nowrap">Roo Code Extension</strong> on your computer for
 							full control, or delegate work to your{" "}
-							<strong className="text-nowrap">Roo Code Cloud Agents</strong> from the web, Slack, Github
+							<strong className="text-nowrap">Roo Code Cloud Agents</strong> from the web, Slack, GitHub
 							or wherever your team is.
 						</p>
+						<p>Think of it as adding a few extra engineers who never ask where the staging URL lives.</p>
 					</div>
 					<div className="flex flex-col sm:flex-row gap-4 mb-16">
 						<div className="flex flex-col items-center gap-2">
@@ -49,7 +56,9 @@ export default async function Home() {
 									<ArrowRight className="ml-2 size-5" />
 								</a>
 							</Button>
-							<span className="text-xs text-muted-foreground">Free and Open Source</span>
+							<span className="text-xs text-muted-foreground">
+								Free, open source, and low on mystery meat.
+							</span>
 						</div>
 
 						<div className="flex flex-col items-center gap-2">
@@ -61,7 +70,9 @@ export default async function Home() {
 									<ArrowRight className="ml-2 size-5" />
 								</a>
 							</Button>
-							<span className="text-xs text-muted-foreground">No credit card needed</span>
+							<span className="text-xs text-muted-foreground">
+								No credit card needed. Just reckless optimism.
+							</span>
 						</div>
 					</div>
 
