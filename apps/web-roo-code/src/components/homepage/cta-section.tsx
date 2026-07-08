@@ -6,7 +6,13 @@ export function CTASection() {
 	return (
 		<section className="py-24 bg-muted/30 border-t border-border">
 			<div className="container px-4 mx-auto sm:px-6 lg:px-8 text-center">
-				<h2 className="text-3xl font-bold tracking-tight sm:text-5xl mb-8">Build faster. Solo or Together.</h2>
+				<h2 className="text-3xl font-bold tracking-tight sm:text-5xl mb-4">
+					Build faster. Solo, together, or with a tasteful amount of robot assistance.
+				</h2>
+				<p className="mb-8 text-lg text-muted-foreground">
+					Pick the workflow that fits your day, from hands-on pair programming to &quot;wake me when the PR is
+					open.&quot;
+				</p>
 
 				<div className="flex flex-col sm:flex-row items-center justify-center gap-4">
 					<Button size="lg" className="w-full sm:w-auto h-12 px-8 text-base">

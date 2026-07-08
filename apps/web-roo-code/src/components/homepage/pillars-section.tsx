@@ -55,7 +55,7 @@ export function PillarsSection() {
 						To trust an agent, you have to do it on your own terms.
 					</h2>
 					<p className="text-xl text-muted-foreground max-w-xl mx-auto">
-						Roo is designed from the ground up to give you the confidence to do ever more with AI.
+						Roo is designed to help you do more with AI without also signing up for surprise adventures.
 					</p>
 				</div>
 
@@ -113,8 +113,8 @@ export function PillarsSection() {
 								<h4 className="font-semibold text-lg">On-task and under control.</h4>
 								<div className="text-muted-foreground my-4 space-y-1">
 									<p>
-										As capable as they are, when let loose, LLMs hallucinate, cheat and can cause
-										real damage.
+										As capable as they are, unguided LLMs can hallucinate, cut corners, and
+										occasionally speedrun chaos.
 									</p>
 									<p>
 										Roo&apos;s Modes keep models focused on a given task and limit their access to
@@ -161,8 +161,8 @@ export function PillarsSection() {
 								<h4 className="font-semibold text-lg">Make it fit your workflow.</h4>
 								<div className="text-muted-foreground my-4 space-y-1">
 									<p>
-										Developer tools need to fit like gloves. Highly tweakable,
-										keyboard-shortcut-heavy gloves.
+										Developer tools should fit like gloves. Preferably the kind with keyboard
+										shortcuts, not oven mitts.
 									</p>
 									<p>We made Roo thoughtfully configurable to fit your workflow as best it can.</p>
 								</div>
